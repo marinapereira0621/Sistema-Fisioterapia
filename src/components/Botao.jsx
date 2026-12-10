@@ -1,4 +1,3 @@
-
 function Botao({ children, onClick, tipo = 'button', variante = '' }) {
     return (
         <button
@@ -10,5 +9,4 @@ function Botao({ children, onClick, tipo = 'button', variante = '' }) {
         </button>
     )
 }
-
 export default Botao

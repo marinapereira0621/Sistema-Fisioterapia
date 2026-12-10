@@ -9,7 +9,6 @@ function CampoTexto({
     return (
         <div className="campo-texto">
             <label>{label}</label>
-
             <input
                 type={tipo}
                 value={value}
@@ -19,5 +18,4 @@ function CampoTexto({
         </div>
     )
 }
-
 export default CampoTexto
